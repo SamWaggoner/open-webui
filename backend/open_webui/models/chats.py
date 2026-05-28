@@ -597,8 +597,7 @@ class ChatTable:
             }
         else:
             history['messages'][message_id] = message
-
-        history['currentId'] = message_id
+            history['currentId'] = message_id
 
         chat['history'] = history
 
